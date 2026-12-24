@@ -1,10 +1,5 @@
-<a href="https://guilhempaillet.github.io"><img src="images/banner.png" width="100%" alt="Guilhem Paillet, next to the Toronto skyline, drawn with code symbols"></a>
+I build research agents at **Agility PR**. They help keep a database of two million media contacts up to date. [How we decide which source to trust](https://guilhempaillet.github.io/#agility)
 
-I’m a product manager in Toronto. I build research agents at **Agility PR**. Before that, I shipped voice and chat assistants at **Bell Canada**.
+Before that, I shipped six voice and chat assistants at **Bell Canada**, in English and French. [What happened when I called one before launch](https://guilhempaillet.github.io/#bell)
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://guilhempaillet.github.io/#agility"><img src="images/agility.png" width="100%" alt="Two halves of a face that do not match"></a><br><b>Agility PR</b><br><a href="https://guilhempaillet.github.io/#agility">Two million contacts. Who checks them?</a></td>
-<td width="50%" valign="top"><a href="https://guilhempaillet.github.io/#bell"><img src="images/bell.png" width="100%" alt="A phone handset"></a><br><b>Bell Canada</b><br><a href="https://guilhempaillet.github.io/#bell">I called our voice assistant. It gave me the wrong answer.</a></td>
-</tr>
-</table>
+I studied computer science, and I still like to build the first version myself. More on [my website](https://guilhempaillet.github.io).
